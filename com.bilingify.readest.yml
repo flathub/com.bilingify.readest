@@ -55,7 +55,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/readest/readest.git
-        commit: cefdc9eddc68f7d47cb32d0dd6df387fe5f6e2ca
+        commit: 33eb61a47b48441ddd3e34603cf370f256b0e09a
       - type: archive
         url: https://registry.npmjs.org/pnpm/-/pnpm-11.1.1.tgz
         sha256: 05b282d06332295c736f0b20c8bdf185325bf1bca682c91ed81154a3c6851cc0
